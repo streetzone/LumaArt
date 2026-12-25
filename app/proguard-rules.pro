@@ -1,0 +1,2 @@
+-keep class com.sudip.lumaart.** { *; }
+-keep class com.google.mlkit.** { *; }
